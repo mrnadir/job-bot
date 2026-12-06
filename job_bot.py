@@ -1,4 +1,4 @@
-import utils.session
+pass  # [Git Protector] removed import of quarantined utils.session: import utils.session
 import os, json, requests
 from bs4 import BeautifulSoup
 
